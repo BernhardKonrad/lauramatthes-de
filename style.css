@@ -1,0 +1,62 @@
+/* Platzhalter für lauramatthes.de – Farben aus Farbkonzept 1 „Flyer“ */
+@font-face { font-family: "PT Sans"; src: url(assets/fonts/pt-sans-regular.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "PT Sans"; src: url(assets/fonts/pt-sans-bold.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "GrueneTypeNeue"; src: url(assets/fonts/GrueneTypeNeue.woff2) format("woff2"), url(assets/fonts/GrueneTypeNeue.woff) format("woff"); font-weight: 100 900; font-display: swap; }
+
+:root {
+  --heading: #083335; --ink: #1a2326; --ink-soft: #323d40;
+  --accent: #1cabb0; --accent-dark: #148e93; --accent-text: #0a6b70; --vote: #bd0071;
+  --paper: #e7e9ec; --surface: #fff; --line: #c9d0d5; --footer: #052224;
+  --head: "GrueneTypeNeue", "PT Sans Narrow", "Arial Narrow", sans-serif;
+  --sans: "PT Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--paper); color: var(--ink); font: 17px/1.6 var(--sans); min-height: 100vh; display: flex; flex-direction: column; }
+a { color: var(--accent-text); }
+a:hover { color: var(--heading); }
+.wrap { width: 100%; max-width: 1100px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 40px); }
+
+main { flex: 1; display: flex; align-items: center; padding: clamp(32px, 6vw, 72px) 0; }
+.grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: clamp(28px, 5vw, 64px); align-items: center; }
+.eyebrow { display: flex; align-items: center; gap: .5em; margin: 0 0 1rem; color: var(--accent-text); font-weight: 700; letter-spacing: .12em; text-transform: uppercase; font-size: .82rem; }
+.eyebrow .x { color: var(--vote); display: inline-grid; place-items: center; width: 1.6em; height: 1.6em; border: 2px solid currentColor; border-radius: 50%; font-size: .9em; }
+.name { margin: 0 0 .2rem; font-family: var(--head); font-weight: 400; color: var(--heading); font-size: clamp(1.4rem, 2.6vw, 1.8rem); }
+h1 { margin: 0 0 1.4rem; font-family: var(--head); font-weight: 400; color: var(--heading); font-size: clamp(2.5rem, 6vw, 4.2rem); line-height: 1.04; letter-spacing: -.01em; }
+h1 span { color: #fff; background: var(--accent-dark); padding: 0 .18em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.lead { font-size: clamp(1.08rem, 1.7vw, 1.22rem); color: var(--ink-soft); max-width: 34em; margin: 0 0 1.6rem; }
+.notice { display: inline-block; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 10px; padding: 12px 16px; margin: 0 0 1.6rem; color: var(--ink); }
+.contact { display: flex; flex-wrap: wrap; gap: 12px; margin: 0; padding: 0; list-style: none; }
+.btn { display: inline-flex; align-items: center; gap: .5em; text-decoration: none; font-weight: 700; padding: .75em 1.3em; border-radius: 999px; border: 2px solid var(--heading); }
+.btn-primary { background: var(--heading); color: #fff; }
+.btn-primary:hover { background: #0f4a4d; border-color: #0f4a4d; color: #fff; }
+.btn-ghost { color: var(--heading); }
+.btn-ghost:hover { background: var(--heading); color: #fff; }
+
+.photo { margin: 0; position: relative; }
+.photo::before { content: ""; position: absolute; inset: 18px -14px -14px 18px; background: var(--accent); border-radius: 18px; z-index: 0; }
+.photo img { position: relative; z-index: 1; display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 40% 18%; border-radius: 18px; max-height: 78vh; }
+.photo figcaption { position: absolute; z-index: 2; left: -12px; bottom: 22px; background: var(--surface); border-radius: 10px; padding: 10px 14px; box-shadow: 0 10px 30px rgba(8, 51, 53, .18); font-size: .9rem; line-height: 1.35; }
+.photo figcaption b { display: block; color: var(--heading); }
+
+footer { background: var(--footer); color: rgba(255,255,255,.85); font-size: .9rem; padding: 22px 0; }
+footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; }
+footer a { color: rgba(255,255,255,.9); }
+footer a:hover { color: #fff; }
+footer nav { display: flex; gap: 20px; }
+
+/* Rechtliche Seiten */
+.legal main { display: block; }
+.legal h1 { font-size: clamp(2rem, 5vw, 3rem); }
+.legal h2 { font-family: var(--head); font-weight: 400; color: var(--heading); font-size: 1.4rem; margin: 1.8rem 0 .3rem; }
+.legal p { max-width: 42em; }
+.legal-head { padding: 18px 0; border-bottom: 1px solid var(--line); }
+.legal-head a { text-decoration: none; font-family: var(--head); color: var(--heading); font-size: 1.4rem; }
+
+@media (max-width: 760px) {
+  .grid { grid-template-columns: 1fr; }
+  .photo { order: -1; max-width: 340px; margin: 0 auto 8px; }
+  .photo img { aspect-ratio: 1 / 1; }
+  .photo figcaption { left: 8px; }
+}
