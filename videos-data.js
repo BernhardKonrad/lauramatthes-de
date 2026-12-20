@@ -44,6 +44,15 @@ window.LM_VIDEOS = [
     duration: '0:55',
     topic: 'verwaltung',
   },
+  {
+    title: 'Verwaltung leiten',
+    type: 'video',
+    url: 'https://www.instagram.com/lauramatthes/',
+    video: 'assets/videos/verwaltung-leiten.mp4',
+    poster: 'assets/videos/verwaltung-leiten.jpg',
+    duration: '0:41',
+    topic: 'verwaltung',
+  },
 ];
 
 window.LM_PROFILE = 'https://www.instagram.com/lauramatthes/';
