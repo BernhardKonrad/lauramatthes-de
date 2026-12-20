@@ -1,5 +1,5 @@
 // Besucherstatistik mit GoatCounter (ohne Cookies, ohne Speicherung auf dem Gerät).
-// Zählt nur auf lauramatthes.de, nicht auf Entwurfsseiten oder lokal, und nicht bei „Do Not Track“.
+// Zählt nur auf lauramatthes.de, nicht auf Vorschauseiten oder lokal, und nicht bei „Do Not Track“.
 // Eigene Besuche ausschließen: einmal lauramatthes.de/#toggle-goatcounter aufrufen.
 (() => {
   const CODE = 'lauramatthes';
