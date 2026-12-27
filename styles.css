@@ -369,6 +369,7 @@ p { margin: 0 0 1em; }
 .kurz ul { margin: 0 0 .6em; padding-left: 1.1em; }
 @media screen and (max-width: 640px) { .kurz > div { grid-template-columns: 1fr; } }
 @media print {
+  html, body, .site-header { background: #fff !important; }
   .site-header { position: static; }
   .no-print, .kurz a[href*="#"] { display: none; }
   .legal { padding: 1rem 0; }
