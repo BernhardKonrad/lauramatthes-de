@@ -197,7 +197,7 @@ p { margin: 0 0 1em; }
 /* Green CI: text bar sheared by 12°, the text itself stays upright */
 /* Gold is too light for text on white, so Mering highlights with a gold band instead */
 .hero .eyebrow { display: inline-flex; align-items: center; background: var(--primary); color: var(--accent-on-dark); padding: .45em 1em .45em .5em; border-radius: 999px; }
-.eyebrow .x { color: var(--vote, currentColor); display: inline-grid; place-items: center; width: 1.5em; height: 1.5em; border: 2px solid currentColor; border-radius: 50%; margin-right: .4em; font-size: .9em; }
+.eyebrow .x { flex: none; width: 1.6em; height: 1.6em; margin-right: .5em; fill: none; stroke: var(--vote, currentColor); stroke-width: 2.4; stroke-linecap: round; }
 /* height:auto overrides the width/height attributes so aspect-ratio decides the frame */
 .hero-photo img, .about-photo img { width: 100%; height: auto; border-radius: var(--radius); object-fit: cover; }
 .hero-photo img { aspect-ratio: 4 / 5; object-position: 40% 18%; max-height: 78vh; }
