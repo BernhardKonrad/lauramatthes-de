@@ -375,6 +375,13 @@ p { margin: 0 0 1em; }
 .termin time strong, .termin time span { display: block; }
 .termin h3 { margin: 0 0 .2em; color: var(--heading); font-size: 1.2rem; }
 .termin p { margin: 0; color: var(--ink-soft); }
+.termin.termin--bild { grid-template-columns: 190px 1fr 132px; align-items: start; }
+.termin-bild { width: 132px; height: auto; border-radius: 6px; box-shadow: 0 2px 10px var(--shadow); }
+@media (max-width: 760px) {
+  .termin.termin--bild { grid-template-columns: 1fr 96px; }
+  .termin--bild time, .termin--bild > div { grid-column: 1; }
+  .termin--bild .termin-bild { grid-column: 2; grid-row: 1 / span 2; width: 96px; }
+}
 @media (max-width: 640px) {
   .termin { grid-template-columns: 1fr; }
   .termin time strong, .termin time span { display: inline; }
