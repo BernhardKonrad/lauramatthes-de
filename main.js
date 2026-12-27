@@ -30,3 +30,25 @@ if ('IntersectionObserver' in window) {
   }, { threshold: 0.12 });
   revealables.forEach(el => { el.classList.add('reveal'); io.observe(el); });
 }
+
+// Termine: vergangene ausblenden, den nächsten in der Leiste oben zeigen
+const leiste = document.querySelector('.next-termin');
+if (leiste) {
+  const DAUER = 3 * 60 * 60 * 1000;
+  const kommend = [...document.querySelectorAll('.termin')].filter(li => {
+    const vorbei = Date.parse(li.querySelector('time').dateTime) + DAUER < Date.now();
+    li.hidden = vorbei;
+    return !vorbei;
+  });
+  if (kommend.length) {
+    const li = kommend[0];
+    const [tag, zeit] = ['time strong', 'time span'].map(s => li.querySelector(s).textContent);
+    const ort = li.querySelector('.termin-ort').textContent.split(',')[0];
+    leiste.querySelector('b').textContent = 'Nächster Termin';
+    leiste.querySelector('.next-text').textContent = `${tag}, ${zeit}: ${li.querySelector('h3').textContent}, ${ort}`;
+  } else {
+    leiste.hidden = true;
+    document.getElementById('termine').hidden = true;
+    document.querySelector('.nav a[href="#termine"]').hidden = true;
+  }
+}

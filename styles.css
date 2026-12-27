@@ -361,6 +361,27 @@ p { margin: 0 0 1em; }
 .legal h1 { font-size: clamp(2rem, 5vw, 3rem); color: var(--heading); }
 .legal h2 { font-size: 1.4rem; margin-top: 2em; color: var(--heading); }
 
+/* Termine */
+.next-termin { display: block; background: var(--accent); color: var(--on-accent); text-decoration: none; }
+.next-termin .wrap { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 14px; padding-top: 12px; padding-bottom: 12px; line-height: 1.4; }
+.next-termin b { font-size: .78rem; letter-spacing: .1em; text-transform: uppercase; }
+.next-text { font-weight: 600; }
+.next-more { margin-left: auto; text-decoration: underline; text-underline-offset: 3px; }
+.next-termin:hover .next-more { text-decoration-thickness: 2px; }
+.termine { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.termin { display: grid; grid-template-columns: 190px 1fr; gap: 4px 32px; padding: 18px 0; border-bottom: 1px solid var(--line); }
+.termin[hidden], .next-termin[hidden] { display: none; }
+.termin time { color: var(--heading); }
+.termin time strong, .termin time span { display: block; }
+.termin h3 { margin: 0 0 .2em; color: var(--heading); font-size: 1.2rem; }
+.termin p { margin: 0; color: var(--ink-soft); }
+@media (max-width: 640px) {
+  .termin { grid-template-columns: 1fr; }
+  .termin time strong, .termin time span { display: inline; }
+  .next-termin b { flex-basis: 100%; }
+  .next-more { margin-left: 0; }
+}
+
 /* Auf einen Blick */
 .kurz { margin: 2rem 0; border-top: 1px solid var(--line); }
 .kurz > div { display: grid; grid-template-columns: 150px 1fr; gap: 8px 32px; padding: 18px 0; border-bottom: 1px solid var(--line); }
