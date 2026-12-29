@@ -361,6 +361,14 @@ p { margin: 0 0 1em; }
 .legal h1 { font-size: clamp(2rem, 5vw, 3rem); color: var(--heading); }
 .legal h2 { font-size: 1.4rem; margin-top: 2em; color: var(--heading); }
 
+/* Unterstützung */
+.support-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(28px, 5vw, 64px); align-items: center; }
+.support-grid img { width: 100%; height: auto; border-radius: var(--radius); }
+.support-grid h2 { color: var(--heading); }
+.support-grid .quote p { font-size: 1.2rem; }
+.support-grid .quote footer { margin-top: .6em; color: var(--ink-soft); font-size: .95rem; }
+@media (max-width: 860px) { .support-grid { grid-template-columns: 1fr; } }
+
 /* Termine */
 .next-termin { display: block; background: var(--accent); color: var(--on-accent); text-decoration: none; }
 .next-termin .wrap { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 14px; padding-top: 12px; padding-bottom: 12px; line-height: 1.4; }

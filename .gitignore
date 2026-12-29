@@ -10,3 +10,4 @@ Flyer/
 # Lokale Werkzeuge
 .claude/
 !robots.txt
+!assets/dokumente/*.pdf
